@@ -1,0 +1,8 @@
+{
+  "owner": { "username": "shiyaamirae", "email": "rsranjani01@gmail.com" },
+  "description": "SPF/return-path for Resend",
+  "records": {
+    "MX": [{ "target": "feedback-smtp.eu-west-1.amazonses.com", "priority": 10 }],
+    "TXT": ["v=spf1 include:amazonses.com ~all"]
+  }
+}
