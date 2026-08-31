@@ -1,0 +1,5 @@
+{
+  "owner": { "username": "shiyaamirae", "email": "rsranjani01@gmail.com" },
+  "description": "DKIM key for Resend",
+  "records": { "TXT": ["p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDsAF26XxKvqjuqiDW7Yv4q89CCr0hn0+5kqpe08OTCu9o++aHTdM9HOqjAj69MJunDqaS16myhpLIiBhh9NMi3qdDIdTC6Br3RldG7yxUXtPhUrKtF3XMWdjcqTUmzXAyI7lY897rEWJnepmV0w1O3ThWnsfprAgkJJlFrF9pcvwIDAQAB"] }
+}
